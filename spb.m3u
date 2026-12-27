@@ -524,6 +524,8 @@ http://176.113.48.221:8986/104
 https://github.com/Driver-programist/TVFromSPB/blob/main/2026-06-19_22-28-30.png?raw=true
 #EXTINF:-1 tvg-logo="https://dikoe.tv/media/zoo/images/dikaya_rybalka_67e1f184a6100031eebd08fa2d03d867.jpg" group-title="Познавательное",Дикая рыбалка HD
 https://github.com/Driver-programist/TVFromSPB/blob/main/2026-06-19_22-28-30.png?raw=true
+#EXTINF:-1 tvg-logo="https://github.com/Driver-programist2/tvfromstudios/blob/main/rybnymir.png?raw=true" group-title="Познавательное",Рыбный мир
+http://kinowalk.hopto.org/rybnymirtv_live
 #EXTINF:-1 tvg-logo="https://www.cableman.ru/sites/default/files/ohotnikirybolov_0.png" group-title="Познавательное",Охотник и рыболов international
 https://bl.rutube.ru/livestream/1da5d92af8c55b16241f1eb12a27f00c/index.m3u8?s=EQDGwln6XMntRX8xx2xrBg&e=2098098648&scheme=https
 #EXTINF:-1 tvg-id="ohotnik-i-pybolov" tvg-logo="https://www.cableman.ru/sites/default/files/ohotnikirybolov_0.png" group-title="Познавательное",Охотник и рыболов HD
